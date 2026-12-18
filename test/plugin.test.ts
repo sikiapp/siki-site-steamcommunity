@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { createTestContext, readManifest, runResolveUrl, runThread, runThreadList } from 'siki-site-plugin-sdk/testing'
+import { createTestContext, readManifest, runResolveUrl, runThread, runThreadList } from '@romtenma/siki-site-plugin-sdk/testing'
 import plugin, { bodyToHtml, cookie, linkTarget } from '../src/index'
 
 // board.html is a small hand-written topic list in the shape of Steam's page. Topic pages
